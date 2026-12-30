@@ -7,7 +7,7 @@ google-api-core==2.19.2
 google-cloud-pubsub==2.21.5
 google-cloud-storage==2.19.0
 numpy==1.26.0
-pyarrow==14.0.1
+pyarrow==26.0.1
 python-dateutil==2.8.1
 pytz==2020.1
 requests==2.33.1
